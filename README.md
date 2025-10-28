@@ -2,5 +2,5 @@
 
 Program sederhana untuk membaca `file.csv`, menampilkan, mencari, mengurutkan, dan mengekspor data hotel.
 
-# Files
+## Files
 - `main.c` = sumber program (Windows only, uses <windows.h>)
